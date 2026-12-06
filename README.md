@@ -2,7 +2,9 @@
 
 Code to reproduce the experiments.
 
-Project page: https://github.com/FLAME-NeuRIPS2026
+Project page: https://flame-neurips2026.github.io
+
+Paper: https://arxiv.org/abs/2605.09355
 
 The theoretical results, the continual-stage expert spectra, and the OLMoE-1B-7B
 analysis are in the paper's appendix.
@@ -25,3 +27,16 @@ To analyze the weights, go to `FLAME` and run
 ./src/analysis/run_analysis.sh
 ```
 Results will be saved under `FLAME/src/analysis/results/`.
+
+## Citation
+
+```bibtex
+@inproceedings{
+han2026flame,
+title={{FLAME}: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning},
+author={Xing Han and Shravan S Chaudhari and Tanvi Ranade and Rama Chellappa and Suchi Saria},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=5NwsnKcAvg}
+}
+```
